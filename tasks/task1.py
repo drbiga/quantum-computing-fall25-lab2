@@ -12,4 +12,12 @@ from state import State, run
 
 def run_task():
     """Execute Task 1"""
-    pass
+    s = State(2)
+    s.x(0)
+    print(s)
+    s.x(0)
+    print(s)
+    s.measure_all()
+    print(s)
+    print("-" * 40)
+    print(run(s, shots=int(1e4)))
